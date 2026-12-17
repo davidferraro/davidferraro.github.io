@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Paddock 2 Podium | Ferraro Studios LLC</title>
+    <meta
+      name="description"
+      content="Privacy Policy for Paddock 2 Podium by Ferraro Studios LLC."
+    />
+    <style>
+      :root {
+        --bg: #0b1120;
+        --surface: #131c31;
+        --border: rgba(148, 163, 184, 0.16);
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --accent-hover: #7dd3fc;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+        background: radial-gradient(circle at top, #172554 0%, var(--bg) 55%);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+        line-height: 1.65;
+      }
+
+      .container {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 56px 24px 48px;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      .back {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        margin-bottom: 24px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--muted);
+        text-decoration: none;
+        width: fit-content;
+      }
+
+      .back:hover {
+        color: var(--accent);
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 36px 32px;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: clamp(1.75rem, 4vw, 2.25rem);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .updated {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin: 0 0 24px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .updated strong {
+        color: var(--text);
+      }
+
+      h2 {
+        margin: 28px 0 10px;
+        font-size: 1.15rem;
+        font-weight: 600;
+        color: var(--accent);
+        letter-spacing: -0.01em;
+      }
+
+      p {
+        margin: 0 0 14px;
+        color: var(--muted);
+      }
+
+      p strong {
+        color: var(--text);
+      }
+
+      ul {
+        margin: 0 0 16px;
+        padding-left: 1.35rem;
+        color: var(--muted);
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      a:hover {
+        color: var(--accent-hover);
+        text-decoration: underline;
+      }
+
+      footer {
+        margin-top: 48px;
+        padding-top: 24px;
+        border-top: 1px solid var(--border);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+
+      footer a {
+        color: var(--muted);
+      }
+
+      footer a:hover {
+        color: var(--text);
+      }
+
+      @media (max-width: 520px) {
+        .container {
+          padding-top: 36px;
+        }
+
+        .card {
+          padding: 24px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <a class="back" href="index.html">&larr; Ferraro Studios LLC</a>
+
+      <main class="card">
+        <h1>Privacy Policy</h1>
+        <p class="updated">
+          <strong>App:</strong> Paddock 2 Podium &nbsp;|&nbsp;
+          <strong>Developer:</strong> Ferraro Studios LLC &nbsp;|&nbsp;
+          <strong>Effective Date:</strong> December 6, 2026
+        </p>
+
+        <p>
+          This Privacy Policy explains how <strong>Ferraro Studios LLC</strong>
+          ("we", "us") handles information when you play
+          <strong>Paddock 2 Podium</strong> ("the App") on mobile devices. We
+          respect your privacy and collect only the minimal game-related data
+          needed to provide optional global leaderboards.
+        </p>
+
+        <h2>1. Information Stored Locally on Your Device</h2>
+        <p>
+          Your career save files, stable roster, race history, and game
+          settings are stored locally on your device in an on-device database.
+          You can delete your saves at any time from within the App or by
+          uninstalling the App.
+        </p>
+
+        <h2>2. Information Sent to Global Leaderboards</h2>
+        <p>
+          To power the in-game Global Leaderboards, the App periodically submits
+          non-personal gameplay records to our cloud database (hosted on
+          <strong>Supabase</strong>):
+        </p>
+        <ul>
+          <li>Your chosen in-game stable name, jockey name, and horse names</li>
+          <li>
+            In-game career statistics (such as wins, starts, earnings, titles,
+            and speed figures)
+          </li>
+          <li>
+            A randomly generated game/record identifier used to update your
+            leaderboard entries
+          </li>
+        </ul>
+        <p>
+          Please avoid entering personal information (such as your full real
+          name, email address, or phone number) as your in-game stable, jockey,
+          or horse name, as leaderboard entries are publicly visible to other
+          players.
+        </p>
+
+        <h2>3. Device Sensors</h2>
+        <p>
+          During live races, the App reads your device's accelerometer solely to
+          support tilt-based racing controls. Sensor readings are processed
+          locally in real time and are never stored or transmitted off your
+          device.
+        </p>
+
+        <h2>4. What We Do Not Collect</h2>
+        <ul>
+          <li>We do not require account registration or login.</li>
+          <li>
+            We do not collect your email address, phone number, precise
+            location, contacts, or photos.
+          </li>
+          <li>
+            We do not use third-party advertising SDKs, behavioral tracking, or
+            cross-app tracking.
+          </li>
+          <li>We do not sell or rent any user data.</li>
+        </ul>
+
+        <h2>5. Third-Party Services</h2>
+        <p>
+          The App uses <strong>Supabase</strong> solely to host and serve Global
+          Leaderboard data. You can review Supabase's privacy practices at
+          <a
+            href="https://supabase.com/privacy"
+            target="_blank"
+            rel="noopener noreferrer"
+            >https://supabase.com/privacy</a
+          >.
+        </p>
+
+        <h2>6. Children's Privacy</h2>
+        <p>
+          The App does not knowingly collect personally identifiable information
+          from children under 13 (or the applicable age of digital consent in
+          your jurisdiction). If you believe a child has submitted personal
+          information in a leaderboard display name, please contact us so we can
+          promptly remove it.
+        </p>
+
+        <h2>7. Data Deletion Requests</h2>
+        <p>
+          To request removal of your Global Leaderboard entries, email us with
+          the stable name, jockey name, or horse name(s) you would like removed
+          and we will delete them from our leaderboard database.
+        </p>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy if new features are added to the
+          App. Any updates will be posted on this page with a revised effective
+          date.
+        </p>
+
+        <h2>9. Contact Us</h2>
+        <p>
+          If you have questions about this Privacy Policy or want to request
+          data deletion, please contact us at:<br />
+          <strong>Email:</strong>
+          <a href="mailto:support@ferrarostudios.com"
+            >support@ferrarostudios.com</a
+          >
+        </p>
+      </main>
+
+      <footer>
+        <span>&copy; 2026 Ferraro Studios LLC. All rights reserved.</span>
+        <a href="index.html">Home</a>
+      </footer>
+    </div>
+  </body>
+</html>
