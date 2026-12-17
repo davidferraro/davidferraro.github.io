@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ferraro Studios LLC</title>
+    <meta
+      name="description"
+      content="Ferraro Studios LLC — Independent mobile game studio crafting sports simulation games."
+    />
+    <style>
+      :root {
+        --bg: #0b1120;
+        --surface: #131c31;
+        --border: rgba(148, 163, 184, 0.16);
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --accent-hover: #7dd3fc;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+        background: radial-gradient(circle at top, #172554 0%, var(--bg) 55%);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 64px 24px 48px;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      header {
+        margin-bottom: 48px;
+      }
+
+      .eyebrow {
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin: 0 0 10px;
+      }
+
+      h1 {
+        font-size: clamp(2rem, 5vw, 2.75rem);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        margin: 0 0 14px;
+      }
+
+      .subtitle {
+        font-size: 1.05rem;
+        color: var(--muted);
+        margin: 0;
+        max-width: 560px;
+      }
+
+      main {
+        flex: 1;
+      }
+
+      .section-title {
+        font-size: 0.85rem;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin: 0 0 16px;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 28px;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+      }
+
+      .card h2 {
+        margin: 0 0 8px;
+        font-size: 1.4rem;
+        letter-spacing: -0.01em;
+      }
+
+      .card p {
+        margin: 0 0 22px;
+        color: var(--muted);
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 18px;
+        border-radius: 10px;
+        font-size: 0.92rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background-color 0.15s ease, border-color 0.15s ease,
+          transform 0.15s ease;
+      }
+
+      .btn-primary {
+        background: var(--accent);
+        color: #082f49;
+      }
+
+      .btn-primary:hover {
+        background: var(--accent-hover);
+        transform: translateY(-1px);
+      }
+
+      .btn-secondary {
+        background: rgba(148, 163, 184, 0.1);
+        color: var(--text);
+        border: 1px solid var(--border);
+      }
+
+      .btn-secondary:hover {
+        background: rgba(148, 163, 184, 0.18);
+        transform: translateY(-1px);
+      }
+
+      footer {
+        margin-top: 64px;
+        padding-top: 24px;
+        border-top: 1px solid var(--border);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+
+      footer a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+
+      footer a:hover {
+        color: var(--text);
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <p class="eyebrow">Independent Game Studio</p>
+        <h1>Ferraro Studios LLC</h1>
+        <p class="subtitle">
+          Building deep, approachable sports simulation games for mobile.
+        </p>
+      </header>
+
+      <main>
+        <h2 class="section-title">Games</h2>
+        <article class="card">
+          <h2>Blue Bloods Basketball</h2>
+          <p>
+            A free, in-depth college basketball simulation game. Take control of
+            your program, recruit players, set your gameplan, and build a
+            dynasty from the ground up.
+          </p>
+          <div class="actions">
+            <a
+              class="btn btn-primary"
+              href="https://apps.apple.com/app/id1616736773"
+              target="_blank"
+              rel="noopener noreferrer"
+              >App Store (iOS)</a
+            >
+            <a
+              class="btn btn-secondary"
+              href="https://play.google.com/store/apps/details?id=com.blue_bloods.blue_bloods_sp"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Google Play (Android)</a
+            >
+          </div>
+        </article>
+      </main>
+
+      <footer>
+        <span>&copy; <span id="year"></span> Ferraro Studios LLC</span>
+        <span>
+          <a href="app-ads.txt">app-ads.txt</a>
+        </span>
+      </footer>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
